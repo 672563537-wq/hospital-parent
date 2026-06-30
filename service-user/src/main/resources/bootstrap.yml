@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: service-user
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 127.0.0.1:8848
+      config:
+        server-addr: 127.0.0.1:8848
+        file-extension: yaml
+        # 显式指定要加载的 Data ID（和你在 Nacos 里创建的一模一样）
+        name: service-user-dev
+
+
