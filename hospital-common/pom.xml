@@ -18,19 +18,19 @@
     </properties>
 
     <dependencies>
-        <!-- 1. SpringBoot Web（自带Jackson处理JSON） -->
+
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-web</artifactId>
-            <!-- 版本由父工程锁定，这里不写version -->
+
         </dependency>
-        <!-- 2. 简化实体类（Lombok） -->
+
         <dependency>
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
             <scope>provided</scope>
         </dependency>
-        <!-- 3. 接口文档（Swagger3，帮你凑够50+接口数） -->
+
         <dependency>
             <groupId>org.springdoc</groupId>
             <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>

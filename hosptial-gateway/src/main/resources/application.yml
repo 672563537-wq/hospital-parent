@@ -1,5 +1,5 @@
 server:
-  port: 8084   # 网关统一入口端口
+  port: 8084
 
 spring:
   application:
@@ -7,13 +7,17 @@ spring:
   cloud:
     nacos:
       discovery:
-        server-addr: 127.0.0.1:8848   # 告诉网关去哪里找注册中心
+        server-addr: 127.0.0.1:8848
     gateway:
       routes:
-        # 路由规则：所有 /api/user/** 开头的请求，转发给 service-user
+
         - id: user-route
-          uri: lb://service-user     # lb:// 代表从Nacos取地址
+          uri: lb://service-user
           predicates:
-            - Path=/api/user/login      # 匹配路径
+            - Path=/api/user/login
           filters:
-            - StripPrefix=0          # 0代表不截断前缀，保留 /api/user/login
+            - StripPrefix=0
+        - id: order-route
+          uri: lb://service-order
+          predicates:
+            - Path=/order/**

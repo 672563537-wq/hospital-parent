@@ -1,4 +1,4 @@
-package com.hospital.serviceuser;  // 【关键】必须和启动类在同一个包下
+package com.hospital.serviceuser;
 
 import io.lettuce.core.dynamic.annotation.Value;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -9,7 +9,6 @@ import java.util.Map;
 @RestController
 public class TestController {
 
-    // 最简单的测试接口，不带任何参数
 
     private int timeout;
     @GetMapping("/test")

@@ -13,19 +13,19 @@
     <artifactId>hospital-gateway</artifactId>
 
     <dependencies>
-        <!-- 1. Gateway 核心依赖（不能加web-starter，会冲突） -->
+
         <dependency>
             <groupId>org.springframework.cloud</groupId>
             <artifactId>spring-cloud-starter-gateway</artifactId>
         </dependency>
 
-        <!-- 2. Nacos 服务发现（网关要从注册中心拿服务列表） -->
+
         <dependency>
             <groupId>com.alibaba.cloud</groupId>
             <artifactId>spring-cloud-starter-alibaba-nacos-discovery</artifactId>
         </dependency>
 
-        <!-- 3. 网关负载均衡（lb:// 协议依赖这个） -->
+
         <dependency>
             <groupId>org.springframework.cloud</groupId>
             <artifactId>spring-cloud-starter-loadbalancer</artifactId>

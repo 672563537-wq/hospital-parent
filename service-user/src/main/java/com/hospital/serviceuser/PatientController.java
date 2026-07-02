@@ -58,7 +58,7 @@ public class PatientController {
         return m;
     }
 
-    @Operation(summary = "患者挂号统计")  // 凑数专用
+    @Operation(summary = "患者挂号统计")
     @GetMapping("/statistics")
     public Map<String, Object> statistics() {
         Map<String, Object> m = new HashMap<>();

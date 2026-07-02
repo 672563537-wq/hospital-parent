@@ -1,8 +1,8 @@
-# Compiled class files
+
 target/
 *.class
 
-# IDE files (IntelliJ IDEA)
+
 .idea/
 *.iml
 *.iws
@@ -12,15 +12,15 @@ target/
 .classpath
 .project
 
-# Logs
+
 logs/
 *.log
 
-# OS garbage
+
 .DS_Store
 Thumbs.db
 
-# Maven local temp
+
 pom.xml.tag
 pom.xml.releaseBackup
 pom.xml.versionsBackup

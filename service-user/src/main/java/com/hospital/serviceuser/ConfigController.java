@@ -1,4 +1,4 @@
-package com.hospital.serviceuser;  // 铁律：和 TestController 同包！
+package com.hospital.serviceuser;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.cloud.context.config.annotation.RefreshScope;
@@ -8,10 +8,10 @@ import java.util.HashMap;
 import java.util.Map;
 
 @RestController
-@RefreshScope  // 这个注解让配置能动态刷新，不加的话改配置要重启
+@RefreshScope
 public class ConfigController {
 
-    @Value("${test.timeout:20}")  // 从Nacos读取配置，如果读不到默认20
+    @Value("${test.timeout:20}")
     private int timeout;
 
     @GetMapping("/config/show")

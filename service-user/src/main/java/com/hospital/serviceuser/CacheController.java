@@ -18,7 +18,6 @@ public class CacheController {
     public String setCache(@RequestParam("key") String key,
                            @RequestParam("value") String value,
                            HttpServletRequest request) {
-        // 打印所有请求参数
         Map<String, String[]> paramMap = request.getParameterMap();
         System.out.println("===== 完整请求参数 =====");
         for (Map.Entry<String, String[]> entry : paramMap.entrySet()) {

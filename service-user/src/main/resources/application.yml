@@ -1,23 +1,23 @@
-# 服务端口和名称
+
 server:
   port: 8081
 
 
 spring:
   application:
-    name: service-user # 这个名字就是注册中心里显示的服务名
+    name: service-user
   config:
     import: optional:nacos:service-user-dev.yaml
   datasource:
     url: jdbc:mysql://localhost:3306/hospital_db?useUnicode=true&characterEncoding=utf-8&serverTimezone=Asia/Shanghai
     username: root
-    password: 123456  # 改成你自己的MySQL密码
+    password: 123456
     driver-class-name: com.mysql.cj.jdbc.Driver
   cloud:
     nacos:
       discovery:
-        server-addr: 127.0.0.1:8848  # Nacos注册中心地址
-      config: # 这行是新加的
+        server-addr: 127.0.0.1:8848
+      config:
         server-addr: 127.0.0.1:8848
         file-extension: yaml
 
@@ -28,12 +28,12 @@ spring:
       database: 0
 
 
-# MyBatis-Plus 打印SQL日志（方便调试）
+
 mybatis-plus:
   configuration:
     log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
 
-    # JWT 配置
+
 jwt:
-  secret: abcdefghijklmnopqrstuvwxyz1234567890  # 密钥，至少32位
-  expiration: 7200000                          # 过期时间 2小时
+  secret: abcdefghijklmnopqrstuvwxyz1234567890
+  expiration: 7200000
